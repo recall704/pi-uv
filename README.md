@@ -24,7 +24,7 @@ Once detected, it rewrites to `uv run --project <root> <command>`, which tells u
 
 ```bash
 # Via npm
-pi install npm:pi-uv
+pi install npm:pi-uv@0.1.0
 
 # Via git
 pi install git:github.com/user/pi-uv
