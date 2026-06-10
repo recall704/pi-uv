@@ -1,0 +1,18 @@
+{
+  "name": "pi-uv",
+  "version": "0.1.0",
+  "description": "pi extension — auto-rewrites Python commands to execute inside a uv-managed virtual environment",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/pi-uv.ts"]
+  },
+  "files": [
+    "extensions/",
+    "README.md",
+    "LICENSE"
+  ]
+}
